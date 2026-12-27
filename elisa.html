@@ -20,4 +20,4 @@ g.fillText('Concentration (pg/mL)',400,395);g.fillText('OD 450 nm',8,20);g.strok
 g.strokeStyle='#d9730d';g.setLineDash([7,5]);g.beginPath();g.moveTo(60,Y(uo));g.lineTo(870,Y(uo));g.stroke();g.setLineDash([]);g.lineWidth=1;g.fillStyle='#a9560a';g.fillText('Unknown OD '+uo.toFixed(2),740,Y(uo)-7)}
 $('run').onclick=run;$('chk').onclick=()=>{const v=parseFloat($('ans').value),t=U[st.u];if(isNaN(v)){$('fb').innerHTML='<p>Type a number first.</p>';return}const e=Math.abs(v-t)/t;$('fb').innerHTML=e<=.15?'<p><b>Correct.</b> The model value is '+t+' pg/mL; you are within 15%.</p>':'<p><b>Not yet.</b> Your value is too '+(v>t?'high':'low')+'. Follow the orange line to the curve, then go straight down to the x-axis.</p>'};run();
 </script></main>
-<footer>© 2026 Dr Swathi D | Built with AI assistance (Claude) | No student data is stored on this site</footer></body></html>
+<footer>© 2026 Dr Swathi D | No student data is stored on this site</footer></body></html>
